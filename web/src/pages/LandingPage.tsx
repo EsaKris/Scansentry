@@ -4,7 +4,7 @@ import { Shield, QrCode, Globe, BarChart3, ShieldCheck, ShieldAlert, CheckCircle
 
 export default function LandingPage() {
   
-  // This useEffect adds the scroll animation magic
+  
   useEffect(() => {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
@@ -22,7 +22,7 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen bg-brand-navy text-white font-sans selection:bg-brand-teal selection:text-white overflow-x-hidden">
       
-      {/* GLOBAL ANIMATION STYLES */}
+      
       <style>{`
         @keyframes float {
           0% { transform: translateY(0px); }
@@ -97,7 +97,7 @@ export default function LandingPage() {
             <Link to="/register" className="w-full sm:w-auto px-8 py-4 bg-brand-teal hover:bg-teal-600 text-white font-bold rounded-lg transition-all flex items-center justify-center gap-2 text-lg">
               Create a Secure QR <ArrowRight className="w-5 h-5" />
             </Link>
-            <Link to="/scanner" className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-lg transition-all flex items-center justify-center text-lg">
+            <Link to="/scan" className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-lg transition-all flex items-center justify-center text-lg">
               Try the Scanner
             </Link>
           </div>
@@ -127,7 +127,7 @@ export default function LandingPage() {
             </div>
           </div>
 
-          {/* MOVING LOGO MARQUEE */}
+          
           <div className="mt-12 reveal">
             <p className="text-xs text-slate-500 font-semibold tracking-widest uppercase mb-8">Trusted by modern security teams</p>
             <div className="relative overflow-hidden w-full max-w-4xl mx-auto [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
@@ -148,7 +148,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* THE PROBLEM SECTION (Upgraded) */}
+      
       <section id="security" className="py-24 bg-brand-charcoal relative">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16 reveal">
@@ -160,7 +160,7 @@ export default function LandingPage() {
 
           <div className="grid md:grid-cols-2 gap-8 items-center max-w-5xl mx-auto">
             
-            {/* BLIND SCAN (Bad) */}
+            
             <div className="bg-brand-navy p-8 rounded-2xl border border-white/10 relative reveal opacity-80">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-3">
@@ -179,7 +179,7 @@ export default function LandingPage() {
               </div>
             </div>
 
-            {/* SCANSENTRY SCAN (Good) */}
+            
             <div className="bg-brand-navy p-8 rounded-2xl border-2 border-brand-teal relative reveal shadow-[0_0_30px_rgba(13,148,136,0.15)] animate-float">
               <div className="absolute -top-3 -right-3 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg flex items-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5" /> PROTECTED
@@ -207,7 +207,7 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* HOW IT WORKS */}
+      
       <section id="how-it-works" className="py-24 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 reveal">How ScanSentry works</h2>
