@@ -97,7 +97,7 @@ export default function LandingPage() {
             <Link to="/register" className="w-full sm:w-auto px-8 py-4 bg-brand-teal hover:bg-teal-600 text-white font-bold rounded-lg transition-all flex items-center justify-center gap-2 text-lg">
               Create a Secure QR <ArrowRight className="w-5 h-5" />
             </Link>
-            <Link to="/scan" className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-lg transition-all flex items-center justify-center text-lg">
+            <Link to="/scanner" className="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 text-white font-bold rounded-lg transition-all flex items-center justify-center text-lg">
               Try the Scanner
             </Link>
           </div>
